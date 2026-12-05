@@ -1,0 +1,1408 @@
+{
+ "groups": {
+  "root": {
+   "parent": null,
+   "pivot": [
+    0,
+    -30
+   ]
+  },
+  "body": {
+   "parent": "root",
+   "pivot": [
+    -22,
+    -30
+   ]
+  },
+  "tail": {
+   "parent": "body",
+   "pivot": [
+    -33,
+    -47
+   ]
+  },
+  "legBF": {
+   "parent": "body",
+   "pivot": [
+    -30,
+    -30
+   ]
+  },
+  "legBN": {
+   "parent": "body",
+   "pivot": [
+    -22,
+    -30
+   ]
+  },
+  "wingF": {
+   "parent": "body",
+   "pivot": [
+    -2,
+    -55
+   ]
+  },
+  "wingN": {
+   "parent": "body",
+   "pivot": [
+    -6,
+    -54
+   ]
+  },
+  "legFF": {
+   "parent": "root",
+   "pivot": [
+    12,
+    -30
+   ]
+  },
+  "legFN": {
+   "parent": "root",
+   "pivot": [
+    20,
+    -30
+   ]
+  },
+  "head": {
+   "parent": "root",
+   "pivot": [
+    24,
+    -52
+   ],
+   "scale": 1.18
+  },
+  "earF": {
+   "parent": "head",
+   "pivot": [
+    22,
+    -74
+   ]
+  },
+  "earN": {
+   "parent": "head",
+   "pivot": [
+    32,
+    -77
+   ]
+  },
+  "halo": {
+   "parent": null,
+   "pivot": [
+    33,
+    -124
+   ],
+   "anchor": [
+    35,
+    -84
+   ]
+  }
+ },
+ "parts": [
+  {
+   "group": "wingF",
+   "d": "M -2,-55 C -6,-70 -18,-84 -34,-88 C -30,-81 -31,-77 -36,-74 C -30,-70 -30,-66 -35,-62 C -28,-58 -14,-54 -2,-55 Z",
+   "fill": "#E4ECF7",
+   "stroke": "#B9C8DD",
+   "sw": 1.2,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legBF",
+   "d": "M -37.50,-30.00 Q -37.50,-36.00 -30.00,-36.00 Q -22.50,-36.00 -22.50,-30.00 L -25.00,-4.00 Q -25.00,0.00 -30.00,0.00 Q -35.00,0.00 -35.00,-4.00 Z",
+   "fill": "#CF9A62",
+   "stroke": "#9A6A3E",
+   "sw": 1.2,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legBF",
+   "d": "M -35.00,-9.00 L -25.00,-9.00 L -25.00,-4.00 Q -25.00,0.00 -30.00,0.00 Q -35.00,0.00 -35.00,-4.00 Z",
+   "fill": "#E9DDCB",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legFF",
+   "d": "M 6.50,-30.00 Q 6.50,-36.00 12.00,-36.00 Q 17.50,-36.00 17.50,-30.00 L 17.00,-4.00 Q 17.00,0.00 12.00,0.00 Q 7.00,0.00 7.00,-4.00 Z",
+   "fill": "#CF9A62",
+   "stroke": "#9A6A3E",
+   "sw": 1.2,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legFF",
+   "d": "M 7.00,-12.00 L 17.00,-12.00 L 17.00,-4.00 Q 17.00,0.00 12.00,0.00 Q 7.00,0.00 7.00,-4.00 Z",
+   "fill": "#E9DDCB",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legFF",
+   "d": "M 6.50,-30.00 Q 6.50,-36.00 12.00,-36.00 Q 17.50,-36.00 17.50,-30.00 L 17.00,-20.00 Q 17.00,-16.00 12.00,-16.00 Q 7.00,-16.00 7.00,-20.00 Z",
+   "fill": "#1F2A44",
+   "stroke": null,
+   "sw": 0,
+   "when": "coat",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "earF",
+   "d": "M 16,-71 Q 13,-90 18,-100 Q 27,-91 29,-76 Z",
+   "fill": "#D59A5E",
+   "stroke": "#9A6A3E",
+   "sw": 1.2,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "tail",
+   "d": "M -30,-44 C -42,-46 -52,-58 -53,-72 C -54,-84 -44,-90 -37,-84 C -41,-76 -38,-62 -28,-52 Z",
+   "fill": "#E8B67C",
+   "stroke": "#9A6A3E",
+   "sw": 1.4,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "tail",
+   "d": "M -53,-72 C -54,-84 -44,-90 -37,-84 C -42,-82 -46,-78 -47,-72 Z",
+   "fill": "#B98A5C",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "tail",
+   "d": "M -33,-48 C -40,-52 -46,-60 -47,-68 C -43,-60 -38,-54 -30,-50 Z",
+   "fill": "#FBF4E8",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legBN",
+   "d": "M -30.00,-30.00 Q -30.00,-36.00 -22.00,-36.00 Q -14.00,-36.00 -14.00,-30.00 L -16.50,-4.00 Q -16.50,0.00 -22.00,0.00 Q -27.50,0.00 -27.50,-4.00 Z",
+   "fill": "#E8B67C",
+   "stroke": "#9A6A3E",
+   "sw": 1.4,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legBN",
+   "d": "M -27.50,-9.00 L -16.50,-9.00 L -16.50,-4.00 Q -16.50,0.00 -22.00,0.00 Q -27.50,0.00 -27.50,-4.00 Z",
+   "fill": "#FBF4E8",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legBN",
+   "d": "M -27.50,-1.50 A 6.5,2.4 0 1 1 -14.50,-1.50 A 6.5,2.4 0 1 1 -27.50,-1.50 Z",
+   "fill": "#E7D9C4",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legFN",
+   "d": "M 14.50,-30.00 Q 14.50,-36.00 20.00,-36.00 Q 25.50,-36.00 25.50,-30.00 L 25.00,-4.00 Q 25.00,0.00 20.00,0.00 Q 15.00,0.00 15.00,-4.00 Z",
+   "fill": "#E8B67C",
+   "stroke": "#9A6A3E",
+   "sw": 1.4,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legFN",
+   "d": "M 14.75,-13.00 L 25.25,-13.00 L 25.25,-4.00 Q 25.25,0.00 20.00,0.00 Q 14.75,0.00 14.75,-4.00 Z",
+   "fill": "#FBF4E8",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legFN",
+   "d": "M 14.50,-1.50 A 6.5,2.4 0 1 1 27.50,-1.50 A 6.5,2.4 0 1 1 14.50,-1.50 Z",
+   "fill": "#E7D9C4",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "legFN",
+   "d": "M 14.00,-30.00 Q 14.00,-36.00 20.00,-36.00 Q 26.00,-36.00 26.00,-30.00 L 25.75,-20.00 Q 25.75,-16.00 20.00,-16.00 Q 14.25,-16.00 14.25,-20.00 Z",
+   "fill": "#1F2A44",
+   "stroke": null,
+   "sw": 0,
+   "when": "coat",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "body",
+   "d": "M -39.00,-42.00 A 35,18 0 1 1 31.00,-42.00 A 35,18 0 1 1 -39.00,-42.00 Z",
+   "fill": "#E8B67C",
+   "stroke": "#9A6A3E",
+   "sw": 1.6,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "body",
+   "d": "M -34,-48 C -24,-62 12,-62 26,-52 C 10,-56 -18,-56 -34,-48 Z",
+   "fill": "#D59A5E",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "body",
+   "d": "M -26.00,-31.00 A 24,6.5 0 1 1 22.00,-31.00 A 24,6.5 0 1 1 -26.00,-31.00 Z",
+   "fill": "#FBF4E8",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "body",
+   "d": "M -38,-44 C -38,-62 22,-64 30,-48 C 30,-36 18,-27 4,-26 L -28,-27 C -36,-30 -38,-36 -38,-44 Z",
+   "fill": "houndstooth",
+   "stroke": "#333333",
+   "sw": 1.4,
+   "when": "coat",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "body",
+   "d": "M 30,-48 L 20,-30 L 15,-31 L 24,-50 Z",
+   "fill": "#2B2B2B",
+   "stroke": null,
+   "sw": 0,
+   "when": "coat",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "body",
+   "d": "M 11.00,-42.00 A 11,14 0 1 1 33.00,-42.00 A 11,14 0 1 1 11.00,-42.00 Z",
+   "fill": "#FBF4E8",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "wingN",
+   "d": "M -6,-54 C -10,-70 -22,-86 -40,-92 C -35,-84 -36,-80 -42,-76 C -35,-72 -35,-67 -41,-63 C -34,-58 -18,-52 -6,-54 Z",
+   "fill": "#FFFFFF",
+   "stroke": "#B9C8DD",
+   "sw": 1.4,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "wingN",
+   "d": "M -14,-58 C -20,-66 -26,-72 -34,-76",
+   "fill": null,
+   "stroke": "#B9C8DD",
+   "sw": 1.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "wingN",
+   "d": "M -14,-56 C -22,-60 -28,-63 -35,-65",
+   "fill": null,
+   "stroke": "#B9C8DD",
+   "sw": 1.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 17.00,-66.00 A 18,15.5 0 1 1 53.00,-66.00 A 18,15.5 0 1 1 17.00,-66.00 Z",
+   "fill": "#E8B67C",
+   "stroke": "#9A6A3E",
+   "sw": 1.6,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 27.00,-57.00 A 12,7 0 1 1 51.00,-57.00 A 12,7 0 1 1 27.00,-57.00 Z",
+   "fill": "#FBF4E8",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 40,-68 Q 56,-70 62,-62 Q 61,-55 46,-54 Q 40,-57 40,-68 Z",
+   "fill": "#FBF4E8",
+   "stroke": "#9A6A3E",
+   "sw": 1.2,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 56.60,-63.00 A 4.4,3.6 0 1 1 65.40,-63.00 A 4.4,3.6 0 1 1 56.60,-63.00 Z",
+   "fill": "#1D1918",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 60.70,-64.30 A 1.3,0.8 0 1 1 63.30,-64.30 A 1.3,0.8 0 1 1 60.70,-64.30 Z",
+   "fill": "#6B6260",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 60,-57 Q 54,-55 48,-57.5",
+   "fill": null,
+   "stroke": "#5A3A26",
+   "sw": 1.3,
+   "when": "mouth:closed",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 47,-57.5 Q 54,-49 61,-57 Q 54,-54 47,-57.5 Z",
+   "fill": "#5A2A22",
+   "stroke": null,
+   "sw": 0,
+   "when": "mouth:open",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 48,-56.5 Q 54,-50 61,-56.5 Q 54,-53.5 48,-56.5 Z",
+   "fill": "#5A2A22",
+   "stroke": null,
+   "sw": 0,
+   "when": "mouth:tongue",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 50,-54 Q 50,-45 55,-45 Q 59,-46 58,-54 Z",
+   "fill": "#F07F8C",
+   "stroke": "#C85566",
+   "sw": 1.0,
+   "when": "mouth:tongue",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 37.40,-75.50 A 2.6,1.6 0 1 1 42.60,-75.50 A 2.6,1.6 0 1 1 37.40,-75.50 Z",
+   "fill": "#F8E9D2",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 39.70,-70.00 A 3.3,3.9 0 1 1 46.30,-70.00 A 3.3,3.9 0 1 1 39.70,-70.00 Z",
+   "fill": "#3A2414",
+   "stroke": null,
+   "sw": 0.0,
+   "when": "eyes:open",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 43.05,-71.40 A 1.15,1.15 0 1 1 45.35,-71.40 A 1.15,1.15 0 1 1 43.05,-71.40 Z",
+   "fill": "#FFFFFF",
+   "stroke": null,
+   "sw": 0.0,
+   "when": "eyes:open",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 39.5,-69 Q 43,-66.5 46.5,-69",
+   "fill": null,
+   "stroke": "#3A2414",
+   "sw": 1.6,
+   "when": "eyes:closed",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 39.5,-68 Q 43,-72.5 46.5,-68",
+   "fill": null,
+   "stroke": "#3A2414",
+   "sw": 1.6,
+   "when": "eyes:happy",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 18,-58 Q 27,-48 37,-53 L 36,-48.5 Q 26,-43.5 16.5,-54 Z",
+   "fill": "#C8352B",
+   "stroke": "#8E2219",
+   "sw": 1.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 24.70,-44.50 A 3.3,3.3 0 1 1 31.30,-44.50 A 3.3,3.3 0 1 1 24.70,-44.50 Z",
+   "fill": "#F2C230",
+   "stroke": "#A77F10",
+   "sw": 1.0,
+   "when": null,
+   "name": "bell",
+   "glow": false
+  },
+  {
+   "group": "earN",
+   "d": "M 25,-74 Q 24,-93 31,-103 Q 40,-92 41,-77 Z",
+   "fill": "#E8B67C",
+   "stroke": "#9A6A3E",
+   "sw": 1.4,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "earN",
+   "d": "M 28.5,-77 Q 28.5,-90 31.5,-97 Q 37,-89 37.5,-79 Z",
+   "fill": "#EDB0A6",
+   "stroke": null,
+   "sw": 0.0,
+   "when": null,
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 31,-80 L 40,-108 L 49,-80 Q 40,-76 31,-80 Z",
+   "fill": "#5BC0EB",
+   "stroke": "#2E86AB",
+   "sw": 1.2,
+   "when": "hat",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 33.5,-87 L 46.5,-87 L 45.2,-91 L 34.8,-91 Z M 36.6,-97 L 43.4,-97 L 42.3,-100.5 L 37.7,-100.5 Z",
+   "fill": "#FDE74C",
+   "stroke": null,
+   "sw": 0,
+   "when": "hat",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "head",
+   "d": "M 36.20,-109.00 A 3.8,3.8 0 1 1 43.80,-109.00 A 3.8,3.8 0 1 1 36.20,-109.00 Z",
+   "fill": "#FF5E78",
+   "stroke": null,
+   "sw": 0,
+   "when": "hat",
+   "name": null,
+   "glow": false
+  },
+  {
+   "group": "halo",
+   "d": "M 19.00,-124.00 A 14,4.2 0 1 1 47.00,-124.00 A 14,4.2 0 1 1 19.00,-124.00 Z",
+   "fill": null,
+   "stroke": "#FFD84D",
+   "sw": 3.2,
+   "when": null,
+   "name": null,
+   "glow": true
+  }
+ ],
+ "poses": {
+  "stand": {},
+  "sit": {
+   "body": {
+    "rot": -32,
+    "dx": 0,
+    "dy": -2,
+    "sx": 1,
+    "sy": 1
+   },
+   "tail": {
+    "rot": 55,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legBN": {
+    "rot": -70,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 0.62
+   },
+   "legBF": {
+    "rot": -70,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 0.62
+   },
+   "legFN": {
+    "rot": 0,
+    "dx": -9,
+    "dy": -15,
+    "sx": 1,
+    "sy": 1.5
+   },
+   "legFF": {
+    "rot": 0,
+    "dx": -9,
+    "dy": -15,
+    "sx": 1,
+    "sy": 1.5
+   },
+   "head": {
+    "rot": -4,
+    "dx": -11,
+    "dy": -24,
+    "sx": 1,
+    "sy": 1
+   },
+   "wingN": {
+    "rot": 30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "wingF": {
+    "rot": 30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   }
+  },
+  "lie": {
+   "body": {
+    "rot": 0,
+    "dx": 0,
+    "dy": 19,
+    "sx": 1,
+    "sy": 1
+   },
+   "tail": {
+    "rot": 70,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legBN": {
+    "rot": -88,
+    "dx": 2,
+    "dy": 0,
+    "sx": 1,
+    "sy": 0.62
+   },
+   "legBF": {
+    "rot": -88,
+    "dx": 2,
+    "dy": 0,
+    "sx": 1,
+    "sy": 0.62
+   },
+   "legFN": {
+    "rot": -90,
+    "dx": 2,
+    "dy": 21,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFF": {
+    "rot": -90,
+    "dx": -6,
+    "dy": 21,
+    "sx": 1,
+    "sy": 1
+   },
+   "head": {
+    "rot": 0,
+    "dx": 6,
+    "dy": 19,
+    "sx": 1,
+    "sy": 1
+   },
+   "wingN": {
+    "rot": 14,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "wingF": {
+    "rot": 14,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   }
+  },
+  "sleep": {
+   "body": {
+    "rot": 0,
+    "dx": 0,
+    "dy": 19,
+    "sx": 1,
+    "sy": 1
+   },
+   "tail": {
+    "rot": 100,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legBN": {
+    "rot": -88,
+    "dx": 2,
+    "dy": 0,
+    "sx": 1,
+    "sy": 0.62
+   },
+   "legBF": {
+    "rot": -88,
+    "dx": 2,
+    "dy": 0,
+    "sx": 1,
+    "sy": 0.62
+   },
+   "legFN": {
+    "rot": -90,
+    "dx": 2,
+    "dy": 21,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFF": {
+    "rot": -90,
+    "dx": -6,
+    "dy": 21,
+    "sx": 1,
+    "sy": 1
+   },
+   "head": {
+    "rot": 20,
+    "dx": 4,
+    "dy": 24,
+    "sx": 1,
+    "sy": 1
+   },
+   "earN": {
+    "rot": -22,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "earF": {
+    "rot": -22,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "wingN": {
+    "rot": 18,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "wingF": {
+    "rot": 18,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "eyes": "closed"
+  },
+  "bellyup": {
+   "root": {
+    "rot": 0,
+    "dx": 0,
+    "dy": -4,
+    "sx": 1,
+    "sy": -1
+   },
+   "legFN": {
+    "rot": 35,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFF": {
+    "rot": 55,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legBN": {
+    "rot": -30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legBF": {
+    "rot": -50,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "head": {
+    "rot": 110,
+    "dx": 4,
+    "dy": 4,
+    "sx": 1,
+    "sy": 1
+   },
+   "tail": {
+    "rot": 150,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "wingN": {
+    "rot": 160,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "wingF": {
+    "rot": 170,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "eyes": "happy",
+   "mouth": "tongue",
+   "haloFixed": [
+    10,
+    60
+   ]
+  },
+  "jump": {
+   "body": {
+    "rot": -12,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFN": {
+    "rot": -55,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFF": {
+    "rot": -45,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legBN": {
+    "rot": 45,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legBF": {
+    "rot": 35,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "head": {
+    "rot": -8,
+    "dx": 0,
+    "dy": -4,
+    "sx": 1,
+    "sy": 1
+   },
+   "earN": {
+    "rot": -18,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "earF": {
+    "rot": -18,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "tail": {
+    "rot": -10,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   }
+  },
+  "held": {
+   "legFN": {
+    "rot": 12,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1.1
+   },
+   "legFF": {
+    "rot": 8,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1.1
+   },
+   "legBN": {
+    "rot": 10,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1.1
+   },
+   "legBF": {
+    "rot": 6,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1.1
+   },
+   "tail": {
+    "rot": 50,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "earN": {
+    "rot": -10,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "earF": {
+    "rot": -10,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "head": {
+    "rot": 6,
+    "dx": 0,
+    "dy": 2,
+    "sx": 1,
+    "sy": 1
+   }
+  },
+  "eat": {
+   "body": {
+    "rot": 10,
+    "dx": 0,
+    "dy": 2,
+    "sx": 1,
+    "sy": 1
+   },
+   "head": {
+    "rot": 42,
+    "dx": 8,
+    "dy": 20,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFN": {
+    "rot": -6,
+    "dx": 0,
+    "dy": 4,
+    "sx": 1,
+    "sy": 0.9
+   },
+   "legFF": {
+    "rot": -6,
+    "dx": 0,
+    "dy": 4,
+    "sx": 1,
+    "sy": 0.9
+   },
+   "tail": {
+    "rot": -15,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   }
+  },
+  "bow": {
+   "body": {
+    "rot": 22,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFN": {
+    "rot": -82,
+    "dx": 6,
+    "dy": 22,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFF": {
+    "rot": -82,
+    "dx": -2,
+    "dy": 22,
+    "sx": 1,
+    "sy": 1
+   },
+   "head": {
+    "rot": -6,
+    "dx": 6,
+    "dy": 22,
+    "sx": 1,
+    "sy": 1
+   },
+   "tail": {
+    "rot": -30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "mouth": "tongue"
+  },
+  "scratch": {
+   "body": {
+    "rot": -32,
+    "dx": 0,
+    "dy": -2,
+    "sx": 1,
+    "sy": 1
+   },
+   "tail": {
+    "rot": 55,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legBN": {
+    "rot": -150,
+    "dx": 4,
+    "dy": -4,
+    "sx": 1,
+    "sy": 0.9
+   },
+   "legBF": {
+    "rot": -70,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 0.62
+   },
+   "legFN": {
+    "rot": 0,
+    "dx": -9,
+    "dy": -15,
+    "sx": 1,
+    "sy": 1.5
+   },
+   "legFF": {
+    "rot": 0,
+    "dx": -9,
+    "dy": -15,
+    "sx": 1,
+    "sy": 1.5
+   },
+   "head": {
+    "rot": 18,
+    "dx": -11,
+    "dy": -20,
+    "sx": 1,
+    "sy": 1
+   },
+   "eyes": "happy",
+   "wingN": {
+    "rot": 30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "wingF": {
+    "rot": 30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   }
+  },
+  "dig": {
+   "body": {
+    "rot": 14,
+    "dx": 0,
+    "dy": 2,
+    "sx": 1,
+    "sy": 1
+   },
+   "head": {
+    "rot": 30,
+    "dx": 6,
+    "dy": 16,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFN": {
+    "rot": -30,
+    "dx": 0,
+    "dy": 2,
+    "sx": 1,
+    "sy": 0.9
+   },
+   "tail": {
+    "rot": -25,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   }
+  },
+  "beg": {
+   "body": {
+    "rot": -32,
+    "dx": 0,
+    "dy": -2,
+    "sx": 1,
+    "sy": 1
+   },
+   "tail": {
+    "rot": 55,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legBN": {
+    "rot": -70,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 0.62
+   },
+   "legBF": {
+    "rot": -70,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 0.62
+   },
+   "legFN": {
+    "rot": -20,
+    "dx": -9,
+    "dy": -15,
+    "sx": 1,
+    "sy": 1.5
+   },
+   "legFF": {
+    "rot": 0,
+    "dx": -9,
+    "dy": -15,
+    "sx": 1,
+    "sy": 1.5
+   },
+   "head": {
+    "rot": -14,
+    "dx": -11,
+    "dy": -25,
+    "sx": 1,
+    "sy": 1
+   },
+   "mouth": "tongue"
+  },
+  "walk": {},
+  "run": {
+   "body": {
+    "rot": -3,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "earN": {
+    "rot": -22,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "earF": {
+    "rot": -22,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "mouth": "tongue",
+   "tail": {
+    "rot": -20,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   }
+  },
+  "bark": {
+   "head": {
+    "rot": -12,
+    "dx": 0,
+    "dy": -2,
+    "sx": 1,
+    "sy": 1
+   },
+   "mouth": "open",
+   "tail": {
+    "rot": -15,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   }
+  },
+  "shake": {},
+  "sniff": {
+   "body": {
+    "rot": 6,
+    "dx": 0,
+    "dy": 1,
+    "sx": 1,
+    "sy": 1
+   },
+   "head": {
+    "rot": 30,
+    "dx": 6,
+    "dy": 14,
+    "sx": 1,
+    "sy": 1
+   }
+  },
+  "spin": {},
+  "pounce": {
+   "body": {
+    "rot": 16,
+    "dx": 0,
+    "dy": 2,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFN": {
+    "rot": -40,
+    "dx": 0,
+    "dy": 6,
+    "sx": 1,
+    "sy": 0.8
+   },
+   "legFF": {
+    "rot": -40,
+    "dx": 0,
+    "dy": 6,
+    "sx": 1,
+    "sy": 0.8
+   },
+   "head": {
+    "rot": -4,
+    "dx": 4,
+    "dy": 12,
+    "sx": 1,
+    "sy": 1
+   },
+   "tail": {
+    "rot": -35,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "mouth": "tongue"
+  },
+  "peek": {},
+  "stretch": {
+   "body": {
+    "rot": 22,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFN": {
+    "rot": -82,
+    "dx": 6,
+    "dy": 22,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFF": {
+    "rot": -82,
+    "dx": -2,
+    "dy": 22,
+    "sx": 1,
+    "sy": 1
+   },
+   "head": {
+    "rot": -6,
+    "dx": 6,
+    "dy": 22,
+    "sx": 1,
+    "sy": 1
+   },
+   "tail": {
+    "rot": -30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "mouth": "tongue"
+  },
+  "fall": {
+   "legFN": {
+    "rot": -40,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legFF": {
+    "rot": -30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legBN": {
+    "rot": 30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "legBF": {
+    "rot": 20,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "earN": {
+    "rot": -30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "earF": {
+    "rot": -30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "tail": {
+    "rot": -30,
+    "dx": 0,
+    "dy": 0,
+    "sx": 1,
+    "sy": 1
+   },
+   "mouth": "open"
+  }
+ }
+}

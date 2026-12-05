@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+
+    <AssemblyName>AngelPet</AssemblyName>
+    <RootNamespace>AngelPet</RootNamespace>
+    <StartupObject>AngelPet.Program</StartupObject>
+    <ApplicationIcon>Assets\icon.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+
+    <Product>Angel Pet</Product>
+    <Version>1.0.0</Version>
+    <Description>Bé thiên thần trên desktop</Description>
+  </PropertyGroup>
+
+  <!-- Cấu hình khi xuất file .exe để gửi bạn bè -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+  </PropertyGroup>
+
+  <!-- Repo GitHub dùng để tự cập nhật. GitHub Actions tự điền (owner/repo); để trống = tắt tự cập nhật. -->
+  <PropertyGroup>
+    <UpdateRepo Condition="'$(UpdateRepo)' == ''"></UpdateRepo>
+  </PropertyGroup>
+  <ItemGroup>
+    <AssemblyMetadata Include="UpdateRepo" Value="$(UpdateRepo)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\rig.json" LogicalName="AngelPet.rig.json" />
+    <Resource Include="Assets\icon.ico" />
+  </ItemGroup>
+
+</Project>
